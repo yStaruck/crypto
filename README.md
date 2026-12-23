@@ -7,42 +7,38 @@
 <sub>**Português** · [English](README.en.md)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/mesa-escuro.png">
-  <img src="docs/img/mesa-claro.png" alt="Tela Moedas: lista com preços ao vivo, força, situação e o plano da mesa para a moeda escolhida" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/agentes-escuro.webp">
+  <img src="docs/img/agentes-claro.webp" alt="Tela Agentes: quatro estratégias comparadas com o Bitcoin de janeiro de 2023 a junho de 2025, com a queda desde o topo e o resultado de cada teste" width="100%">
 </picture>
 
 </div>
 
 ## O que faz
 
-- **Lista ampla:** cerca de 390 criptomoedas com preço em tempo real, inclusive memecoins, com busca e filtros. A lista acompanha a bolsa sozinha.
-- **Curto prazo:** operações de até 7 dias, com previsão de 1 e 7 dias.
-- **Longo prazo:** outra carteira, com operações de até 180 dias e previsão de 30 e 90 dias.
-- **Compras só nas maiores:** a mesa avalia todas, mas só compra entre as 20 mais negociadas dos últimos 90 dias.
-- **Agente de dúvidas:** responde em linguagem simples com um guia próprio e a IA do seu PC. Perguntas sobre lucro, risco e "devo comprar?" recebem só texto revisado.
-- **Conversa dos agentes:** a IA explica os números do dia e não decide. Fala com número que não está nos dados é descartada.
-- **Risco:** cerca de 1% da carteira por operação, stop em todas e pausa de 14 dias se a carteira cair 15%.
+- **Mercado ao vivo:** cerca de 390 criptomoedas, inclusive memecoins, com busca, força e o motivo de cada decisão.
+- **Duas carteiras:** curto prazo, com operações de até 7 dias, e longo prazo, de até 180. As compras ficam entre as 20 moedas mais negociadas.
+- **Quatro agentes:** cada um segue uma ideia diferente, com carteira e diário próprios, e é comparado com simplesmente segurar Bitcoin.
+- **Risco:** a mesa arrisca cerca de 1% por operação, usa stop em todas e pausa por 14 dias se cair 15%.
+- **Agente de dúvidas:** explica os números em linguagem simples com a IA do seu PC. Ele não decide compras.
 
-O piloto automático funciona enquanto o programa está aberto. A decisão de compra sai uma vez por dia, às 21h de Brasília.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/moedas-escuro.webp">
+  <img src="docs/img/moedas-claro.webp" alt="Tela Moedas: lista com preços ao vivo, força, situação e o plano da mesa para a moeda escolhida" width="100%">
+</picture>
 
-## O que a simulação mostra
+## Onde o projeto está
 
-**A mesa ainda não ganha de forma confiável.** Foram cinco anos, com taxas e com as moedas que saíram da bolsa. Os parâmetros de cada semestre vieram só de dados anteriores:
+**Nenhuma estratégia passou em todos os testes ainda.** Os critérios são escritos antes da medição, e quem reprova não é ajustado para passar.
 
-| | Resultado | Maior queda | Operações | Acerto |
-| --- | --- | --- | --- | --- |
-| Curto prazo | −17,4% | 36% | 760 | 39% |
-| Longo prazo | −4,8% | 21% | 164 | 26% |
-| Segurar Bitcoin | −4,4% | 67% | | |
-| Segurar todas as moedas | −80,8% | 82% | | |
+| Mesa, 5 anos com taxas | Resultado | Maior queda | Operações |
+| --- | --- | --- | --- |
+| Curto prazo | −17,4% | 36% | 760 |
+| Longo prazo | −4,8% | 21% | 164 |
+| Segurar Bitcoin | −4,4% | 67% | |
 
-- Sortear moedas nos mesmos dias foi tão bom quanto a mesa em 70% das vezes no curto prazo e em 44% no longo. Para liberar dinheiro real, esse número precisa ficar abaixo de 5%.
-- Um estudo anterior mostrava +104,5% no curto prazo. Ele usava 15 moedas escolhidas hoje, ou seja, só as que sobreviveram.
-- Sem o limite das 20 mais negociadas, o curto prazo perdia 37,0%. O limite entrou depois desse resultado, então a confirmação precisa vir da simulação ao vivo.
-- Acertar 85% é possível com alvo de 2% e stop de 12%, mas perde 0,76% por operação.
-
-**A operação com capital real só abre quando a estratégia passar em todos os critérios acima.** Até lá, o sistema não envia ordens. Resultado passado não garante ganho.
+- **Melhor agente até agora:** o Termostato rendeu 285,5% de janeiro de 2023 a junho de 2025, com queda máxima de 18,8%. Segurar Bitcoin rendeu 543,9%, com queda de 28,1%. Ele passou em 5 de 6 critérios e falhou em provar que não foi sorte.
+- **Capital real:** só abre depois de uma lista de 10 condições, que inclui passar em um período lacrado e em 180 dias ao vivo. Até lá, o sistema não envia ordens.
 
 ## Disponibilidade
 
-Projeto de pesquisa em desenvolvimento, sem download público. Esta página mostra o projeto; o código é privado. Nada aqui é recomendação de investimento.
+Em desenvolvimento, sem download público. O código é privado. Resultado passado não garante ganho, e nada aqui é recomendação de investimento.
