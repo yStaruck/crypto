@@ -2,7 +2,7 @@
 
 # Crypto
 
-**Uma mesa de agentes que acompanha cerca de 390 criptomoedas com dinheiro fictício e preços reais.**
+**Plataforma de trading com IA que acompanha cerca de 390 criptomoedas em tempo real, em construção para operar capital real com risco controlado.**
 
 <sub>**Português** · [English](README.en.md)</sub>
 
@@ -41,7 +41,7 @@ O piloto automático funciona enquanto o programa está aberto. A decisão de co
 - Sem o limite das 20 mais negociadas, o curto prazo perdia 37,0%. O limite entrou depois desse resultado, então a confirmação precisa vir da simulação ao vivo.
 - Acertar 85% é possível com alvo de 2% e stop de 12%, mas perde 0,76% por operação.
 
-**Não há ordem real neste projeto.** Resultado passado não garante ganho.
+**A operação com capital real só abre quando a estratégia passar em todos os critérios acima.** Até lá, o sistema não envia ordens. Resultado passado não garante ganho.
 
 ## Disponibilidade
 

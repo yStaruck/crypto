@@ -2,7 +2,7 @@
 
 # Crypto
 
-**A desk of agents that tracks about 390 cryptocurrencies with play money and real prices.**
+**AI trading platform that tracks about 390 cryptocurrencies in real time, being built to trade real capital with controlled risk.**
 
 <sub>[Português](README.md) · **English**</sub>
 
@@ -41,7 +41,7 @@ Autopilot works while the program is open. Buying decisions come once a day, at 
 - Without the top 20 limit, the short term lost 37.0%. The limit was added after seeing that, so confirmation has to come from the live simulation.
 - An 85% win rate is possible with a 2% target and a 12% stop, but it loses 0.76% per trade.
 
-**This project places no real orders.** Past results do not guarantee gains.
+**Trading real capital only opens once the strategy passes every check above.** Until then, the system sends no orders. Past results do not guarantee gains.
 
 ## Availability
 
